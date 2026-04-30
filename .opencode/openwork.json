@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "workspace": {
+    "name": "aaaa",
+    "createdAt": 1777512892862,
+    "preset": "starter"
+  },
+  "authorizedRoots": [
+    "\\\\?\\D:\\aaaa"
+  ]
+}

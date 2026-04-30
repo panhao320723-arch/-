@@ -1,0 +1,17 @@
+# ============================================================================
+# DreamWeaver - AI 写作辅助后端 依赖清单
+# 安装方式：pip install -r requirements.txt
+# ============================================================================
+
+# --- Web 框架 ---
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+
+# --- 数据验证与配置管理 ---
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# --- LLM 编排框架 ---
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0

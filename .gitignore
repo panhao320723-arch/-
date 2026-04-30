@@ -1,0 +1,9 @@
+# DreamWeaver: ignore nested backend and build artifacts
+backend/
+.opencode/node_modules/
+__pycache__/
+**/__pycache__/
+*.pyc
+.env
+*.log
+.node_modules/
